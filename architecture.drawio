@@ -1,0 +1,148 @@
+<mxfile host="65bd71144e">
+    <diagram name="Architecture &amp; Privacy Flow" id="dbc-app">
+        <mxGraphModel dx="1388" dy="2438" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="central" value="Dragon Boat Club App&#xa;Tencent Ecosystem — Phase One" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="670" y="-200" width="280" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="privTitle" value="User Privacy &amp; Agreement Flow" style="text;html=1;strokeColor=none;fillColor=none;fontSize=13;fontStyle=1;fontColor=#3a5f91;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="5" width="420" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="cold" value="Cold Launch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="40" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="privdialog" value="WeChat Privacy Dialog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="130" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="manifest" value="Privacy Manifest JSON&#xa;&#xa;submitted to WeChat,&#xa;lists sensitive fields" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry y="230" width="180" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="disclosure" value="User Disclosure Modal&#xa;&#xa;name, WeChat account,&#xa;profile picture" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="230" width="180" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="policy" value="Privacy Policy Document&#xa;&#xa;justifies necessity of&#xa;each data point" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="230" width="180" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="agrees" value="User Agrees" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="360" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" value="WeChat Login via CloudBase&#xa;wx.login() → openid" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="460" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="setup" value="Athlete Profile Setup" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="560" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="cold" target="privdialog" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="privdialog" target="manifest" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="privdialog" target="disclosure" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="privdialog" target="policy" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="manifest" target="agrees" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="disclosure" target="agrees" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="policy" target="agrees" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="agrees" target="login" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" style="endArrow=classic;html=1;strokeColor=#6c8ebf;" parent="1" source="login" target="setup" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="eLeft" style="endArrow=classic;html=1;strokeColor=#6c8ebf;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="central" target="cold" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="archTitle" value="Technical Architecture" style="text;html=1;strokeColor=none;fillColor=none;fontSize=13;fontStyle=1;fontColor=#4a7c45;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1100" y="5" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="tencent" value="Tencent Cloud Ecosystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1180" y="40" width="240" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="cloudbase" value="CloudBase&#xa;Serverless Functions&#xa;&#xa;WeChat auth + API logic" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="160" width="240" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="tencentdb" value="TencentDB&#xa;&#xa;athlete + roster data" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1320" y="160" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="miniprog" value="WeChat Mini Program&#xa;(athlete client)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1180" y="300" width="240" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="dbnote" value="Phase One: Tencent-hosted.&#xa;&#xa;Future: decouple to external&#xa;provider for international CDN&#xa;and API access — no WeChat&#xa;reapproval needed." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;dashed=1;fontSize=11;fontStyle=2;align=left;spacingLeft=10;spacingTop=6;" parent="1" vertex="1">
+                    <mxGeometry x="1550" y="150" width="230" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="a1" style="endArrow=classic;html=1;strokeColor=#82b366;" parent="1" source="tencent" target="cloudbase" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a2" style="endArrow=classic;html=1;strokeColor=#82b366;" parent="1" source="tencent" target="tencentdb" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a3" style="endArrow=classic;html=1;strokeColor=#82b366;" parent="1" source="tencent" target="miniprog" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a4" value="queries" style="endArrow=classic;html=1;strokeColor=#82b366;fontSize=10;fontStyle=2;" parent="1" source="cloudbase" target="tencentdb" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a5" value="wx.request()" style="endArrow=classic;html=1;strokeColor=#82b366;fontSize=10;fontStyle=2;" parent="1" source="miniprog" target="cloudbase" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a6" style="endArrow=none;html=1;strokeColor=#666666;dashed=1;" parent="1" source="tencentdb" target="dbnote" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="eRight" style="endArrow=classic;html=1;strokeColor=#82b366;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="central" target="tencent" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="futureTitle" value="Future State — Database Decoupling" style="text;html=1;strokeColor=none;fillColor=none;fontSize=13;fontStyle=1;fontColor=#666666;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1100" y="470" width="500" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="extdb" value="External Database Provider&#xa;(AWS RDS / Google Cloud SQL)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1160" y="520" width="260" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="intweb" value="International Web App&#xa;via Global CDN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1470" y="535" width="240" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" value="decouple" style="endArrow=classic;html=1;strokeColor=#666666;dashed=1;fontSize=10;fontStyle=2;" parent="1" source="tencentdb" target="extdb" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" value="fronts" style="endArrow=classic;html=1;strokeColor=#666666;dashed=1;fontSize=10;fontStyle=2;" parent="1" source="extdb" target="intweb" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cross" value="privacy agreement enables data collection" style="endArrow=classic;html=1;strokeColor=#9673a6;dashed=1;dashPattern=1 4;strokeWidth=2;fontSize=10;fontStyle=2;fontColor=#9673a6;" parent="1" source="agrees" target="cloudbase" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="legendTitle" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="680" width="100" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="legPriv" value="Privacy &amp; Agreement Flow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="710" width="200" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="legArch" value="Technical Architecture" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="744" width="200" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="legFut" value="Future State" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="778" width="200" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="legCrossLine" style="endArrow=classic;html=1;strokeColor=#9673a6;dashed=1;dashPattern=1 4;strokeWidth=2;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="260" y="724" as="sourcePoint"/>
+                        <mxPoint x="360" y="724" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legCrossLabel" value="Cross-link (privacy → architecture)" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#9673a6;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="710" width="240" height="28" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
